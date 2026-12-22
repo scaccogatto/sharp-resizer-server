@@ -53,9 +53,9 @@
     "@types/express": "^5.0.6",
     "@types/node": "^22.20.8",
     "@types/supertest": "^7.2.1",
-    "oxlint": "^1.97.0",
+    "oxlint": "^1.98.0",
     "supertest": "^7.3.2",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }
